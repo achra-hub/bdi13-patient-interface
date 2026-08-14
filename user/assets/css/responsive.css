@@ -1,0 +1,721 @@
+/* ============================================
+   Responsive CSS - BDI-13 Patient Interface
+   ============================================ */
+
+/* Extra Large Devices (1200px and up) */
+@media (min-width: 1200px) {
+    .container {
+        max-width: var(--container-max-width);
+    }
+
+    .welcome-title {
+        font-size: var(--font-size-5xl);
+    }
+
+    .question-text {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+/* Large Devices (992px to 1199px) */
+@media (max-width: 1199px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .medical-illustration {
+        max-width: 350px;
+    }
+}
+
+/* Medium Devices (768px to 991px) - Tablet */
+@media (max-width: 991px) {
+    .container {
+        max-width: 720px;
+        padding: 0 var(--spacing-md);
+    }
+
+    /* Navigation */
+    .nav-content {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .nav-controls {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Home Page */
+    .welcome-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .welcome-description {
+        font-size: var(--font-size-base);
+    }
+
+    .medical-illustration {
+        max-width: 300px;
+    }
+
+    .warning-card {
+        flex-direction: column;
+        text-align: center;
+        padding: var(--spacing-lg);
+    }
+
+    .warning-content {
+        text-align: center;
+    }
+
+    /* Cards */
+    .card {
+        padding: var(--spacing-lg);
+    }
+
+    /* Form */
+    .form-row-3,
+    .form-row-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Questionnaire */
+    .question-card {
+        padding: var(--spacing-lg);
+    }
+
+    .question-text {
+        font-size: var(--font-size-lg);
+    }
+
+    .answer-option {
+        padding: var(--spacing-md) var(--spacing-lg);
+    }
+
+    /* Review */
+    .review-item {
+        padding: var(--spacing-md);
+    }
+
+    /* Success */
+    .success-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .success-animation {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* Toast */
+    .toast {
+        min-width: 280px;
+    }
+
+    /* Modal */
+    .modal {
+        margin: var(--spacing-lg);
+    }
+}
+
+/* Small Devices (576px to 767px) - Large Mobile */
+@media (max-width: 767px) {
+    .container {
+        max-width: 540px;
+        padding: 0 var(--spacing-md);
+    }
+
+    /* Navigation */
+    .navbar {
+        padding: var(--spacing-sm) 0;
+    }
+
+    .nav-brand {
+        gap: var(--spacing-sm);
+    }
+
+    .hospital-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hospital-logo svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .app-name {
+        font-size: var(--font-size-lg);
+    }
+
+    .app-subtitle {
+        font-size: var(--font-size-xs);
+    }
+
+    /* Main Content */
+    .main-content {
+        padding: var(--spacing-lg) 0;
+    }
+
+    /* Home Page */
+    .home-page {
+        min-height: auto;
+    }
+
+    .hero-section {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .welcome-title {
+        font-size: var(--font-size-2xl);
+        line-height: var(--line-height-normal);
+    }
+
+    .welcome-description {
+        font-size: var(--font-size-sm);
+    }
+
+    .medical-illustration {
+        max-width: 250px;
+    }
+
+    .warning-card {
+        padding: var(--spacing-md);
+    }
+
+    .warning-content h3 {
+        font-size: var(--font-size-base);
+    }
+
+    .warning-content p {
+        font-size: var(--font-size-xs);
+    }
+
+    /* Buttons */
+    .btn-large {
+        padding: var(--spacing-md) var(--spacing-xl);
+        font-size: var(--font-size-base);
+    }
+
+    /* Footer */
+    .footer {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-md);
+    }
+
+    .footer-links {
+        justify-content: center;
+        gap: var(--spacing-md);
+    }
+
+    /* Form */
+    .form-row,
+    .form-row-2,
+    .form-row-3,
+    .form-row-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+
+    /* Cards */
+    .card {
+        padding: var(--spacing-md);
+    }
+
+    .card-header {
+        margin-bottom: var(--spacing-md);
+        padding-bottom: var(--spacing-md);
+    }
+
+    .card-title {
+        font-size: var(--font-size-lg);
+    }
+
+    /* Questionnaire */
+    .questionnaire-page {
+        padding: 0;
+    }
+
+    .question-card {
+        padding: var(--spacing-md);
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .question-card-header {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        margin-bottom: var(--spacing-md);
+        padding-bottom: var(--spacing-md);
+    }
+
+    .question-number-badge {
+        width: 40px;
+        height: 40px;
+        font-size: var(--font-size-base);
+    }
+
+    .question-text {
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .question-description {
+        font-size: var(--font-size-sm);
+    }
+
+    .answer-option {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .answer-option label {
+        font-size: var(--font-size-sm);
+    }
+
+    .answer-option-with-desc .answer-option-desc {
+        margin-left: 32px;
+        font-size: var(--font-size-xs);
+    }
+
+    .question-navigation {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .question-nav-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .question-nav-buttons .btn {
+        width: 100%;
+    }
+
+    /* Progress */
+    .progress-steps {
+        flex-wrap: wrap;
+        gap: var(--spacing-xs);
+    }
+
+    .step-circle {
+        width: 32px;
+        height: 32px;
+        font-size: var(--font-size-xs);
+    }
+
+    .step-label {
+        font-size: 10px;
+    }
+
+    /* Review */
+    .review-page {
+        padding: 0;
+    }
+
+    .review-summary {
+        padding: var(--spacing-lg);
+    }
+
+    .review-summary-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .review-item {
+        padding: var(--spacing-md);
+    }
+
+    .review-item-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+
+    .review-question-number {
+        width: 28px;
+        height: 28px;
+        font-size: var(--font-size-xs);
+    }
+
+    .review-question-text {
+        margin-left: 0;
+        margin-top: var(--spacing-xs);
+        font-size: var(--font-size-sm);
+    }
+
+    .review-answer {
+        padding-left: 0;
+        font-size: var(--font-size-sm);
+    }
+
+    /* Success */
+    .success-page {
+        padding: 0;
+    }
+
+    .success-container {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .success-animation {
+        width: 80px;
+        height: 80px;
+    }
+
+    .success-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .success-message {
+        font-size: var(--font-size-sm);
+    }
+
+    .success-details {
+        padding: var(--spacing-md);
+    }
+
+    /* Toast */
+    .toast-container {
+        top: var(--spacing-md);
+        right: var(--spacing-md);
+        left: var(--spacing-md);
+    }
+
+    .toast {
+        min-width: auto;
+        width: 100%;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+        padding: var(--spacing-md);
+    }
+
+    .modal {
+        margin: 0;
+        max-height: calc(100vh - 2 * var(--spacing-md));
+    }
+
+    .modal-header,
+    .modal-body,
+    .modal-footer {
+        padding: var(--spacing-md);
+    }
+
+    /* Progress Steps */
+    .progress-steps {
+        display: none;
+    }
+
+    /* Keyboard Hint */
+    .keyboard-hint {
+        display: none;
+    }
+}
+
+/* Extra Small Devices (480px and below) - Small Mobile */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    /* Navigation */
+    .nav-brand {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-controls {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .language-selector,
+    .icon-button {
+        width: 100%;
+    }
+
+    .language-selector select {
+        width: 100%;
+    }
+
+    /* Home Page */
+    .welcome-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .welcome-description {
+        font-size: var(--font-size-sm);
+    }
+
+    .medical-illustration {
+        max-width: 200px;
+    }
+
+    .warning-card {
+        padding: var(--spacing-sm);
+    }
+
+    .warning-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .warning-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* Buttons */
+    .btn {
+        padding: var(--spacing-sm) var(--spacing-lg);
+        font-size: var(--font-size-sm);
+    }
+
+    .btn-large {
+        padding: var(--spacing-md) var(--spacing-lg);
+        font-size: var(--font-size-base);
+    }
+
+    .btn svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    /* Form */
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="number"],
+    input[type="date"],
+    input[type="password"],
+    select,
+    textarea {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--font-size-sm);
+    }
+
+    /* Cards */
+    .card {
+        padding: var(--spacing-sm);
+        border-radius: var(--radius-lg);
+    }
+
+    /* Questionnaire */
+    .question-card {
+        padding: var(--spacing-sm);
+        border-radius: var(--radius-lg);
+    }
+
+    .question-number-badge {
+        width: 36px;
+        height: 36px;
+        font-size: var(--font-size-sm);
+    }
+
+    .question-text {
+        font-size: var(--font-size-sm);
+    }
+
+    .answer-option {
+        padding: var(--spacing-xs) var(--spacing-sm);
+    }
+
+    .answer-option input[type="radio"] {
+        width: 18px;
+        height: 18px;
+    }
+
+    .answer-option label {
+        font-size: var(--font-size-xs);
+    }
+
+    /* Progress Bar */
+    .progress {
+        height: 6px;
+    }
+
+    /* Review */
+    .review-summary {
+        padding: var(--spacing-md);
+    }
+
+    .review-summary-title {
+        font-size: var(--font-size-lg);
+    }
+
+    .review-summary-subtitle {
+        font-size: var(--font-size-sm);
+    }
+
+    /* Success */
+    .success-animation {
+        width: 60px;
+        height: 60px;
+    }
+
+    .success-title {
+        font-size: var(--font-size-lg);
+    }
+
+    .success-message {
+        font-size: var(--font-size-sm);
+    }
+
+    /* Footer */
+    .footer-links {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    /* Icon Button */
+    .icon-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Badge */
+    .badge {
+        padding: var(--spacing-xs) var(--spacing-sm);
+        font-size: 10px;
+    }
+
+    /* Alert */
+    .alert {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--font-size-xs);
+    }
+
+    /* Spinner */
+    .spinner {
+        width: 20px;
+        height: 20px;
+    }
+
+    .spinner-lg {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Landscape Orientation for Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    .main-content {
+        padding: var(--spacing-md) 0;
+    }
+
+    .home-page {
+        min-height: auto;
+        padding: var(--spacing-md) 0;
+    }
+
+    .hero-content {
+        gap: var(--spacing-md);
+    }
+
+    .welcome-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .medical-illustration {
+        max-width: 200px;
+    }
+
+    .warning-card {
+        padding: var(--spacing-sm);
+    }
+
+    .success-container {
+        padding: var(--spacing-md);
+    }
+
+    .question-card {
+        padding: var(--spacing-md);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .footer,
+    .nav-controls,
+    .question-navigation,
+    .btn,
+    .toast-container,
+    .keyboard-hint {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+
+    .question-card {
+        page-break-inside: avoid;
+    }
+
+    .review-item {
+        page-break-inside: avoid;
+    }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .hospital-logo svg,
+    .medical-illustration svg {
+        image-rendering: -webkit-optimize-contrast;
+    }
+}
+
+/* Touch Devices */
+@media (hover: none) and (pointer: coarse) {
+    .answer-option:hover {
+        transform: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+
+    .btn:hover {
+        transform: none;
+    }
+
+    /* Increase touch targets */
+    .answer-option {
+        padding: var(--spacing-lg);
+    }
+
+    .btn {
+        min-height: 48px;
+    }
+
+    .icon-button {
+        width: 48px;
+        height: 48px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+        width: 24px;
+        height: 24px;
+    }
+}
